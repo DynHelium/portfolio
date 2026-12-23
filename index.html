@@ -245,10 +245,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <div class="cards">
 
       <article class="card feature">
-        <h3>sanguozhi-rag</h3>
+        <h3>Three Kingdoms Chatbot</h3>
         <p class="meta">Retrieval-augmented generation (RAG) · Python · Gradio · MIT · 2026</p>
-        <p>What do the <i>Records of the Three Kingdoms</i> actually say? Ask in Chinese or English, and the agent searches the original text, Pei Songzhi’s commentary and a modern translation. It cites the passages behind its answer. A separate check matches each quotation word for word against the classical text.</p>
-        <p class="result">With retrieval, Claude Haiku gave fully correct answers to <strong>91 of 100 questions</strong>, up from 49 without retrieval. An LLM graded both sets of answers in a single evaluation run.</p>
+        <p>I built an open-source, source-grounded AI chatbot for the <i>Records of the Three Kingdoms</i>, combining hybrid retrieval (BM25 and vector search), multi-turn tool calling, and automated citation verification against Classical Chinese source texts.</p>
+        <p class="result">I developed a comprehensive LLM evaluation harness covering a 100-question benchmark and 81 dialogue turns. I optimized retrieval to reduce returned source text by <strong>approximately 30% in offline replay</strong>, while retaining access to original passages.</p>
         <div class="go">
           <a href="https://github.com/DynHelium/sanguozhi-rag">Code on GitHub</a>
           <a href="https://huggingface.co/spaces/helium-hf/sanguozhi-rag">Live demo</a>
